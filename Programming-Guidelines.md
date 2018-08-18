@@ -1,10 +1,11 @@
 Width always comes before height
 
-functions: fooBar();
-variables: fooBar;
-Members: fooBar;
-Methods: FooBar();
-Class: FooBar;
+Naming convention:
+* functions: `fooBar();`
+* variables: `fooBar;`
+* Members: `fooBar;`
+* Methods: `FooBar();`
+* Class: `FooBar;`
 
 in *.cpp gaps after bottom of function only when moving to different category of functions/methods
 
