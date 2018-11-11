@@ -1,4 +1,14 @@
-Width always comes before height
+Width limit of 80 characters.
+
+Tabs are used for indentation
+Spaces are used for alignment
+
+```
+	void KeyCB(GLFWwindow* _window, int key, int scancode, int action,
+	           int mods);
+```
+
+Width comes before height
 
 Naming convention:
 * functions: `fooBar();`
